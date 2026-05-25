@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.bai1_ss8.Bai1Ss8ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-25T01:50:09.161Z" hostname="DESKTOP-750M4LN" time="8.893">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.bai1_ss8.Bai1Ss8ApplicationTests" time="0.664"/>
+  <system-out><![CDATA[08:50:09.424 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai1_ss8.Bai1Ss8ApplicationTests]: Bai1Ss8ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+08:50:09.554 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai1_ss8.Bai1Ss8Application for test class com.example.bai1_ss8.Bai1Ss8ApplicationTests
+08:50:09.667 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai1_ss8.Bai1Ss8ApplicationTests]: Bai1Ss8ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+08:50:09.668 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai1_ss8.Bai1Ss8Application for test class com.example.bai1_ss8.Bai1Ss8ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-05-25T08:50:10.081+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] c.e.bai1_ss8.Bai1Ss8ApplicationTests     : Starting Bai1Ss8ApplicationTests using Java 17.0.12 with PID 15812 (started by Loc Nguyen in D:\BaiTapBenRIKKEIEDU\web sevice\session8\Bai1_ss8)
+2026-05-25T08:50:10.082+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] c.e.bai1_ss8.Bai1Ss8ApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T08:50:10.887+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T08:50:10.974+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 75 ms. Found 2 JPA repository interfaces.
+2026-05-25T08:50:11.637+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T08:50:11.746+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T08:50:12.670+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T08:50:12.709+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T08:50:13.093+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a97517
+2026-05-25T08:50:13.095+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T08:50:13.174+07:00  WARN 15812 --- [Bai1_ss8] [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T08:50:13.203+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/quanlykhachhang?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: quanlykhachhang/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T08:50:14.385+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    create table inventory_logs (
+        id bigint not null auto_increment,
+        action varchar(255),
+        detail TEXT,
+        time_stamp datetime(6),
+        primary key (id)
+    ) engine=InnoDB
+Hibernate: 
+    create table products (
+        id bigint not null auto_increment,
+        name varchar(255),
+        price float(53),
+        quantity integer,
+        sku varchar(255) not null,
+        primary key (id)
+    ) engine=InnoDB
+Hibernate: 
+    alter table products 
+       drop index UKfhmd06dsmj6k0n90swsh8ie9g
+Hibernate: 
+    alter table products 
+       add constraint UKfhmd06dsmj6k0n90swsh8ie9g unique (sku)
+2026-05-25T08:50:14.528+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T08:50:14.643+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-25T08:50:16.286+07:00  WARN 15812 --- [Bai1_ss8] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T08:50:17.357+07:00  INFO 15812 --- [Bai1_ss8] [    Test worker] c.e.bai1_ss8.Bai1Ss8ApplicationTests     : Started Bai1Ss8ApplicationTests in 7.591 seconds (process running for 9.237)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
